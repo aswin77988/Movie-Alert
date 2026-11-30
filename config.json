@@ -1,7 +1,11 @@
+
 {
-  "detector": "bms_date",
+  "detector": "venue_date",
   "movie": "Avengers: Doomsday",
   "requested_date": "20261217",
-  "url_template": "https://in.bookmyshow.com/movies/palakkad/avengers-doomsday/buytickets/ET00439706/{date}",
+  "url_template": "https://in.bookmyshow.com/cinemas/palakkad/cnc-cinemas-4k-atmos-chunnambuthara-palakkad/buytickets/CNCV/{date}",
+  "venue_code": "CNCV",
+  "venue_label": "CNC V Cinemas, Chunnambuthara",
   "min_references": 10
 }
+
